@@ -1,0 +1,5 @@
+Local IP address:
+	192.168.18.19
+
+Public IP address:
+	38.252.212.2
